@@ -8,7 +8,7 @@ export const event = {
   start: null, // ISO date-time, e.g. '2027-03-06T09:00:00-06:00'. Drives the countdown and the live schedule row.
   dateLabel: null, // e.g. 'March 6–7, 2027'
   venue: null, // e.g. 'HCC Central Campus, Houston'
-  registerUrl: null, // e.g. 'https://forms.gle/...'
+  registerUrl: 'https://registration.socio.events/e/controlz', // Webex Events (formerly Socio) registration page
   contactEmail: null, // e.g. 'hello@hackhcc.org'
 };
 
